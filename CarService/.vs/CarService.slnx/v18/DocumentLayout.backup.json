@@ -1,66 +1,121 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\",
+  "WorkspaceRootPath": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\dtos\\mappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\mappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\controllers\\workorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\controllers\\workorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\controllers\\workorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\controllers\\servicecategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\controllers\\servicecategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\controllers\\servicecategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\dtos\\servicecategorydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\servicecategorydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\dtos\\workorderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\controllers\\mecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\controllers\\mecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\dtos\\workorderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\workorderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\dtos\\servicedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\servicedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\dtos\\clientdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\clientdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\extensions\\queryableextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\extensions\\queryableextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\dtos\\paging.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\paging.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\errors\\appexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\errors\\appexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\errors\\appexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\errors\\appexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\errors\\appexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\errors\\appexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\pricing\\servicepricecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\auth\\bearersecurityschemetransformer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\auth\\bearersecurityschemetransformer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\auth\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\auth\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\auth\\claimsprincipalextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\auth\\claimsprincipalextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\auth\\policies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\auth\\policies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\auth\\appclaims.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\auth\\appclaims.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\auth\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\auth\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MuxaJlu4\\AppData\\Roaming\\Microsoft\\UserSecrets\\5e1bd257-20c8-4abc-81eb-0f2381f4464f\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\dtos\\mappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\mappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\dtos\\servicecategorydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\servicecategorydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\dtos\\servicedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\servicedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\extensions\\queryableextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\extensions\\queryableextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\dtos\\paging.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\dtos\\paging.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\pricing\\servicepricecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\pricing\\servicepricecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\pricing\\iservicepricecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab7\\carservice\\carservice.api\\pricing\\iservicepricecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\pricing\\iservicepricecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|c:\\users\\muxajlu4\\desktop\\\u0432\u043D\u0442\u0443\\c.3 s.1\\\u0440\u043F\u0437\u043F .net\\lab6\\carservice\\carservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{EFFC6020-FF51-C27A-1B28-54E990B54742}|CarService.api\\CarService.api.csproj|solutionrelative:carservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -70,101 +125,31 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ServiceCategoriesController.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Controllers\\ServiceCategoriesController.cs",
-              "RelativeDocumentMoniker": "CarService.api\\Controllers\\ServiceCategoriesController.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Controllers\\ServiceCategoriesController.cs",
-              "RelativeToolTip": "CarService.api\\Controllers\\ServiceCategoriesController.cs",
-              "ViewState": "AgIAAHMAAAAAAAAAAADwv4sAAAABAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "ClientDtos.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\ClientDtos.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Dtos\\ClientDtos.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\ClientDtos.cs",
+              "RelativeToolTip": "CarService.api\\Dtos\\ClientDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T08:38:28.424Z",
+              "WhenOpened": "2026-12-07T13:17:49.889Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ServicesController.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Controllers\\ServicesController.cs",
-              "RelativeDocumentMoniker": "CarService.api\\Controllers\\ServicesController.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Controllers\\ServicesController.cs",
-              "RelativeToolTip": "CarService.api\\Controllers\\ServicesController.cs",
-              "ViewState": "AgIAAMoAAAAAAAAAAADwv+IAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T08:38:51.109Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "WorkOrdersController.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Controllers\\WorkOrdersController.cs",
-              "RelativeDocumentMoniker": "CarService.api\\Controllers\\WorkOrdersController.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Controllers\\WorkOrdersController.cs",
-              "RelativeToolTip": "CarService.api\\Controllers\\WorkOrdersController.cs",
-              "ViewState": "AgIAABcBAAAAAAAAAADwvy8BAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T09:37:03.504Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MappingExtensions.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Dtos\\MappingExtensions.cs",
-              "RelativeDocumentMoniker": "CarService.api\\Dtos\\MappingExtensions.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Dtos\\MappingExtensions.cs",
-              "RelativeToolTip": "CarService.api\\Dtos\\MappingExtensions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T08:39:23.416Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Program.cs",
-              "RelativeDocumentMoniker": "CarService.api\\Program.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Program.cs*",
-              "RelativeToolTip": "CarService.api\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T08:40:33.62Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ServiceCategoryDtos.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Dtos\\ServiceCategoryDtos.cs",
-              "RelativeDocumentMoniker": "CarService.api\\Dtos\\ServiceCategoryDtos.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Dtos\\ServiceCategoryDtos.cs",
-              "RelativeToolTip": "CarService.api\\Dtos\\ServiceCategoryDtos.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T08:39:30.907Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "WorkOrderDtos.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Dtos\\WorkOrderDtos.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\WorkOrderDtos.cs",
               "RelativeDocumentMoniker": "CarService.api\\Dtos\\WorkOrderDtos.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Dtos\\WorkOrderDtos.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\WorkOrderDtos.cs",
               "RelativeToolTip": "CarService.api\\Dtos\\WorkOrderDtos.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAADwvzgAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwDoAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T09:37:34.693Z",
               "EditorCaption": "",
@@ -173,54 +158,152 @@
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "ServiceDtos.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Dtos\\ServiceDtos.cs",
-              "RelativeDocumentMoniker": "CarService.api\\Dtos\\ServiceDtos.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Dtos\\ServiceDtos.cs",
-              "RelativeToolTip": "CarService.api\\Dtos\\ServiceDtos.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAADwvyoAAAABAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Program.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Program.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Program.cs",
+              "RelativeToolTip": "CarService.api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T08:39:38.062Z",
+              "WhenOpened": "2026-12-07T08:40:33.62Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "QueryableExtensions.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Extensions\\QueryableExtensions.cs",
-              "RelativeDocumentMoniker": "CarService.api\\Extensions\\QueryableExtensions.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Extensions\\QueryableExtensions.cs",
-              "RelativeToolTip": "CarService.api\\Extensions\\QueryableExtensions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CarService.api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAUwGEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T09:38:17.474Z",
+              "WhenOpened": "2026-12-07T13:17:14.574Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Paging.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Dtos\\Paging.cs",
-              "RelativeDocumentMoniker": "CarService.api\\Dtos\\Paging.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Dtos\\Paging.cs",
-              "RelativeToolTip": "CarService.api\\Dtos\\Paging.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "MeController.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\MeController.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Controllers\\MeController.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\MeController.cs",
+              "RelativeToolTip": "CarService.api\\Controllers\\MeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwDAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T09:37:17.821Z",
+              "WhenOpened": "2026-12-07T13:17:26.62Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "CarService.api\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:17:34.047Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Controllers\\ClientsController.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "CarService.api\\Controllers\\ClientsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:17:21.099Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceCategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\ServiceCategoriesController.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Controllers\\ServiceCategoriesController.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\ServiceCategoriesController.cs",
+              "RelativeToolTip": "CarService.api\\Controllers\\ServiceCategoriesController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAUwJcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:38:28.424Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServicesController.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\ServicesController.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Controllers\\ServicesController.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\ServicesController.cs",
+              "RelativeToolTip": "CarService.api\\Controllers\\ServicesController.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAUwO8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:38:51.109Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkOrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\WorkOrdersController.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Controllers\\WorkOrdersController.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Controllers\\WorkOrdersController.cs",
+              "RelativeToolTip": "CarService.api\\Controllers\\WorkOrdersController.cs",
+              "ViewState": "AgIAAIQBAAAAAAAAAAAUwKkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T09:37:03.504Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
+              "Title": "UserDtos.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\UserDtos.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Dtos\\UserDtos.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\UserDtos.cs",
+              "RelativeToolTip": "CarService.api\\Dtos\\UserDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:17:57.864Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Dtos\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\AuthDtos.cs",
+              "RelativeToolTip": "CarService.api\\Dtos\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:17:43.586Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "AppExceptionHandler.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Errors\\AppExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Errors\\AppExceptionHandler.cs",
               "RelativeDocumentMoniker": "CarService.api\\Errors\\AppExceptionHandler.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Errors\\AppExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Errors\\AppExceptionHandler.cs",
               "RelativeToolTip": "CarService.api\\Errors\\AppExceptionHandler.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAADwvzoAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwDsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T09:37:51.179Z",
               "EditorCaption": "",
@@ -228,13 +311,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "AppExceptions.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Errors\\AppExceptions.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Errors\\AppExceptions.cs",
               "RelativeDocumentMoniker": "CarService.api\\Errors\\AppExceptions.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Errors\\AppExceptions.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Errors\\AppExceptions.cs",
               "RelativeToolTip": "CarService.api\\Errors\\AppExceptions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAADwvxgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T09:37:57.995Z",
               "EditorCaption": "",
@@ -242,11 +325,188 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
+              "Title": "BearerSecuritySchemeTransformer.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\BearerSecuritySchemeTransformer.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Auth\\BearerSecuritySchemeTransformer.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\BearerSecuritySchemeTransformer.cs",
+              "RelativeToolTip": "CarService.api\\Auth\\BearerSecuritySchemeTransformer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA0wC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:16:42.14Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\TokenService.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Auth\\TokenService.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\TokenService.cs",
+              "RelativeToolTip": "CarService.api\\Auth\\TokenService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:17:06.528Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ClaimsPrincipalExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\ClaimsPrincipalExtensions.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Auth\\ClaimsPrincipalExtensions.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\ClaimsPrincipalExtensions.cs",
+              "RelativeToolTip": "CarService.api\\Auth\\ClaimsPrincipalExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:16:48.697Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Policies.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\Policies.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Auth\\Policies.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\Policies.cs",
+              "RelativeToolTip": "CarService.api\\Auth\\Policies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:17:00.61Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppClaims.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\AppClaims.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Auth\\AppClaims.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\AppClaims.cs",
+              "RelativeToolTip": "CarService.api\\Auth\\AppClaims.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:16:35.75Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Auth\\JwtOptions.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Auth\\JwtOptions.cs",
+              "RelativeToolTip": "CarService.api\\Auth\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:16:54.716Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\appsettings.json",
+              "RelativeDocumentMoniker": "CarService.api\\appsettings.json",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\appsettings.json",
+              "RelativeToolTip": "CarService.api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-07T08:40:22.561Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\AppData\\Roaming\\Microsoft\\UserSecrets\\5e1bd257-20c8-4abc-81eb-0f2381f4464f\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\5e1bd257-20c8-4abc-81eb-0f2381f4464f\\secrets.json",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\AppData\\Roaming\\Microsoft\\UserSecrets\\5e1bd257-20c8-4abc-81eb-0f2381f4464f\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\5e1bd257-20c8-4abc-81eb-0f2381f4464f\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-07T13:16:01.524Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MappingExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\MappingExtensions.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Dtos\\MappingExtensions.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\MappingExtensions.cs",
+              "RelativeToolTip": "CarService.api\\Dtos\\MappingExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:39:23.416Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ServiceCategoryDtos.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\ServiceCategoryDtos.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Dtos\\ServiceCategoryDtos.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\ServiceCategoryDtos.cs",
+              "RelativeToolTip": "CarService.api\\Dtos\\ServiceCategoryDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:39:30.907Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ServiceDtos.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\ServiceDtos.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Dtos\\ServiceDtos.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\ServiceDtos.cs",
+              "RelativeToolTip": "CarService.api\\Dtos\\ServiceDtos.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvyoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:39:38.062Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "QueryableExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Extensions\\QueryableExtensions.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Extensions\\QueryableExtensions.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Extensions\\QueryableExtensions.cs",
+              "RelativeToolTip": "CarService.api\\Extensions\\QueryableExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T09:38:17.474Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Paging.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\Paging.cs",
+              "RelativeDocumentMoniker": "CarService.api\\Dtos\\Paging.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Dtos\\Paging.cs",
+              "RelativeToolTip": "CarService.api\\Dtos\\Paging.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T09:37:17.821Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
               "Title": "IServicePriceCalculator.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Pricing\\IServicePriceCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Pricing\\IServicePriceCalculator.cs",
               "RelativeDocumentMoniker": "CarService.api\\Pricing\\IServicePriceCalculator.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Pricing\\IServicePriceCalculator.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Pricing\\IServicePriceCalculator.cs",
               "RelativeToolTip": "CarService.api\\Pricing\\IServicePriceCalculator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -255,28 +515,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 27,
               "Title": "ServicePriceCalculator.cs",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Pricing\\ServicePriceCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Pricing\\ServicePriceCalculator.cs",
               "RelativeDocumentMoniker": "CarService.api\\Pricing\\ServicePriceCalculator.cs",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\Pricing\\ServicePriceCalculator.cs",
+              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab7\\CarService\\CarService.api\\Pricing\\ServicePriceCalculator.cs",
               "RelativeToolTip": "CarService.api\\Pricing\\ServicePriceCalculator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T08:40:04.949Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\appsettings.json",
-              "RelativeDocumentMoniker": "CarService.api\\appsettings.json",
-              "ToolTip": "C:\\Users\\MuxaJlu4\\Desktop\\\u0412\u041D\u0422\u0423\\C.3 S.1\\\u0420\u041F\u0417\u041F .NET\\Lab6\\CarService\\CarService.api\\appsettings.json",
-              "RelativeToolTip": "CarService.api\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-07T08:40:22.561Z",
               "OwnerCaption": "%2"
             }
           ]

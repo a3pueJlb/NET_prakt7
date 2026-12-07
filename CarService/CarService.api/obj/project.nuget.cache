@@ -1,10 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "RJuJTLahZN0=",
+  "dgSpecHash": "yu3eXA0U1pQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab6\\CarService\\CarService.api\\CarService.api.csproj",
+  "projectFilePath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab7\\CarService\\CarService.api\\CarService.api.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.15\\microsoft.aspnetcore.authentication.jwtbearer.10.0.15.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.15\\microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.15\\microsoft.data.sqlite.core.10.0.15.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.15\\microsoft.entityframeworkcore.10.0.15.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.15\\microsoft.entityframeworkcore.abstractions.10.0.15.nupkg.sha512",
@@ -13,12 +15,19 @@
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite\\10.0.15\\microsoft.entityframeworkcore.sqlite.10.0.15.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite.core\\10.0.15\\microsoft.entityframeworkcore.sqlite.core.10.0.15.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.extensions.dependencymodel\\10.0.15\\microsoft.extensions.dependencymodel.10.0.15.nupkg.sha512",
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.19.2\\microsoft.identitymodel.abstractions.8.19.2.nupkg.sha512",
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.19.2\\microsoft.identitymodel.jsonwebtokens.8.19.2.nupkg.sha512",
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.identitymodel.logging\\8.19.2\\microsoft.identitymodel.logging.8.19.2.nupkg.sha512",
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.identitymodel.protocols\\8.19.2\\microsoft.identitymodel.protocols.8.19.2.nupkg.sha512",
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\8.19.2\\microsoft.identitymodel.protocols.openidconnect.8.19.2.nupkg.sha512",
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.19.2\\microsoft.identitymodel.tokens.8.19.2.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\scalar.aspnetcore\\3.4.1\\scalar.aspnetcore.3.4.1.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.13\\sqlitepclraw.bundle_e_sqlite3.2.1.13.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\sqlitepclraw.core\\2.1.13\\sqlitepclraw.core.2.1.13.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.13\\sqlitepclraw.lib.e_sqlite3.2.1.13.nupkg.sha512",
-    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.13\\sqlitepclraw.provider.e_sqlite3.2.1.13.nupkg.sha512"
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.13\\sqlitepclraw.provider.e_sqlite3.2.1.13.nupkg.sha512",
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.19.2\\system.identitymodel.tokens.jwt.8.19.2.nupkg.sha512"
   ],
   "logs": []
 }

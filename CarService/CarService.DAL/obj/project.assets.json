@@ -1004,11 +1004,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab6\\CarService\\CarService.DAL\\CarService.DAL.csproj",
+      "projectUniqueName": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab7\\CarService\\CarService.DAL\\CarService.DAL.csproj",
       "projectName": "CarService.DAL",
-      "projectPath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab6\\CarService\\CarService.DAL\\CarService.DAL.csproj",
+      "projectPath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab7\\CarService\\CarService.DAL\\CarService.DAL.csproj",
       "packagesPath": "C:\\Users\\MuxaJlu4\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab6\\CarService\\CarService.DAL\\obj\\",
+      "outputPath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab7\\CarService\\CarService.DAL\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

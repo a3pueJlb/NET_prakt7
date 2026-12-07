@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "RAB6vCoIqhc=",
+  "dgSpecHash": "y/xDdfqsym0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab6\\CarService\\CarService.DAL\\CarService.DAL.csproj",
+  "projectFilePath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab7\\CarService\\CarService.DAL\\CarService.DAL.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.15\\microsoft.data.sqlite.core.10.0.15.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.15\\microsoft.entityframeworkcore.10.0.15.nupkg.sha512",

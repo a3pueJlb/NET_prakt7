@@ -25,3 +25,17 @@ C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab6\CarService\CarServ
 C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab6\CarService\CarService.DAL\obj\Debug\net10.0\CarService.DAL.pdb
 C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab6\CarService\CarService.DAL\obj\Debug\net10.0\ref\CarService.DAL.dll
 C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab6\CarService\CarService.DAL\obj\Debug\net10.0\CarServi.21C3CB29.Up2Date
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\bin\Debug\net10.0\CarService.DAL.deps.json
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\bin\Debug\net10.0\CarService.DAL.dll
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\bin\Debug\net10.0\CarService.DAL.pdb
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\obj\Debug\net10.0\CarService.DAL.csproj.AssemblyReference.cache
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\obj\Debug\net10.0\CarService.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\obj\Debug\net10.0\CarService.DAL.AssemblyInfoInputs.cache
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\obj\Debug\net10.0\CarService.DAL.AssemblyInfo.cs
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\obj\Debug\net10.0\CarService.DAL.csproj.CoreCompileInputs.cache
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\obj\Debug\net10.0\CarService.DAL.sourcelink.json
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\obj\Debug\net10.0\CarService.DAL.dll
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\obj\Debug\net10.0\refint\CarService.DAL.dll
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\obj\Debug\net10.0\CarService.DAL.pdb
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\obj\Debug\net10.0\ref\CarService.DAL.dll
+C:\Users\MuxaJlu4\Desktop\ВНТУ\C.3 S.1\РПЗП .NET\Lab7\CarService\CarService.DAL\obj\Debug\net10.0\CarServi.21C3CB29.Up2Date

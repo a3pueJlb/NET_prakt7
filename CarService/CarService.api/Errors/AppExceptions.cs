@@ -16,6 +16,14 @@ public class ConflictException : Exception
     }
 }
 
+public class ForbiddenException : Exception
+{
+    public ForbiddenException(string message)
+        : base(message)
+    {
+    }
+}
+
 public class BusinessRuleException : Exception
 {
     public BusinessRuleException(string message)

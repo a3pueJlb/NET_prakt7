@@ -34,6 +34,8 @@ public record WorkOrderDetailsDto(
 
 public class WorkOrderQuery : PageQuery
 {
+    public int? ClientId { get; set; }
+
     public WorkOrderStatus? Status { get; set; }
 
     [StringLength(20)]
@@ -43,7 +45,7 @@ public class WorkOrderQuery : PageQuery
 }
 
 public record CreateWorkOrderDto(
-    [Range(1, int.MaxValue)] int ClientId,
+    [Range(1, int.MaxValue)] int? ClientId,
     [Required, StringLength(100, MinimumLength = 2)] string CarModel,
     [Required, RegularExpression(@"^[A-ZА-ЯІЇЄ]{2}\d{4}[A-ZА-ЯІЇЄ]{2}$",
         ErrorMessage = "Держномер має відповідати шаблону АА1234ВВ")]
